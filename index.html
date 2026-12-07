@@ -3,9 +3,23 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
-  <title>Sheelu & Suraj — Wedding Invitation</title>
+  <title>Sheelu &amp; Suraj — Wedding Invitation</title>
+  <meta name="description" content="8th &amp; 9th February 2027 ✦ Sri Ganganagar — Join us as Sheelu &amp; Suraj begin their forever." />
+
+  <!-- WhatsApp, Text & Social Link Preview Tags -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Sheelu &amp; Suraj — Wedding Invitation" />
+  <meta property="og:description" content="8th &amp; 9th February 2027 ✦ Sri Ganganagar — With love, music, and blessings from our elders, join us in celebration." />
+  <meta property="og:image" content="couple.jpg" />
+  <meta property="og:image:alt" content="Sheelu &amp; Suraj Wedding Invitation" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Sheelu &amp; Suraj — Wedding Invitation" />
+  <meta name="twitter:description" content="8th &amp; 9th February 2027 ✦ Sri Ganganagar" />
+  <meta name="twitter:image" content="couple.jpg" />
+
   <!-- Tailwind CSS -->
   <script src="https://cdn.tailwindcss.com"></script>
+
   <!-- Editorial, Devanagari & Gurmukhi Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -36,12 +50,27 @@
       user-select: none;
     }
 
-    body.lang-hi { font-family: var(--font-hi); }
-    body.lang-pa { font-family: var(--font-pa); }
+    body.lang-hi {
+      font-family: var(--font-hi);
+      line-height: 1.55;
+    }
+    body.lang-pa {
+      font-family: var(--font-pa);
+      line-height: 1.55;
+    }
 
     .font-serif-wedding { font-family: var(--font-serif); }
-    body.lang-hi .font-serif-wedding { font-family: var(--font-hi); }
-    body.lang-pa .font-serif-wedding { font-family: var(--font-pa); }
+    body.lang-hi .font-serif-wedding { font-family: var(--font-hi); line-height: 1.3; }
+    body.lang-pa .font-serif-wedding { font-family: var(--font-pa); line-height: 1.3; }
+
+    /* Gentle gold foil sheen on key headings */
+    @keyframes foilSheen {
+      0%, 100% { filter: brightness(1); }
+      50% { filter: brightness(1.12); }
+    }
+    .gold-sheen {
+      animation: foilSheen 4.5s ease-in-out infinite;
+    }
 
     /* Ambient floating marigold petals */
     @keyframes floatPetal {
@@ -68,7 +97,7 @@
     }
 
     .card-slide {
-      transition: transform 0.38s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.38s ease;
+      transition: transform 0.42s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.42s ease;
       will-change: transform, opacity;
     }
 
@@ -104,7 +133,7 @@
       musicFile: "wedding-tune.mp3",
       ganeshFiles: ["ganesh.gif", "ganesh.png", "ganesh.jpg"],
       coverMediaPrimary: "couple.jpg",
-      coverMediaSecondary: "couple.gif",
+      coverMediaSecondary: "couple.jpeg",
       countdownTargetDate: "2027-02-09T11:00:00",
 
       // Sri Ganganagar coordinates for Open-Meteo 3-day live forecast
@@ -150,11 +179,6 @@
       },
 
       ui: {
-        headerTagline: {
-          en: "Wedding Celebration",
-          hi: "विवाह उत्सव",
-          pa: "ਵਿਆਹ ਦਾ ਜਸ਼ਨ"
-        },
         auspiciousLine: {
           en: "With Divine Blessings",
           hi: "श्री गणेशाय नमः",
@@ -166,14 +190,14 @@
           pa: "ਸ਼ੀਲੂ ਅਤੇ ਸੂਰਜ"
         },
         dateSummary: {
-          en: "8th & 9th February 2027 • Sri Ganganagar",
-          hi: "8 व 9 फ़रवरी 2027 • श्री गंगानगर",
-          pa: "8 ਅਤੇ 9 ਫ਼ਰਵਰੀ 2027 • ਸ੍ਰੀ ਗੰਗਾਨਗਰ"
+          en: "8th & 9th February 2027 ✦ Sri Ganganagar",
+          hi: "8 व 9 फ़रवरी 2027 ✦ श्री गंगानगर",
+          pa: "8 ਅਤੇ 9 ਫ਼ਰਵਰੀ 2027 ✦ ਸ੍ਰੀ ਗੰਗਾਨਗਰ"
         },
         coverStory: {
-          en: "With joy in our hearts and blessings from our elders, we invite you to gather in Sri Ganganagar for two unforgettable days of music, tradition, and togetherness.",
-          hi: "हृदय में अपार हर्ष और बड़ों के आशीर्वाद के साथ, हम आपको संगीत, परंपरा और अपनत्व से भरे इन दो अविस्मरणीय दिनों के लिए श्री गंगानगर में सादर आमंत्रित करते हैं।",
-          pa: "ਦਿਲ ਵਿੱਚ ਬੇਅੰਤ ਖ਼ੁਸ਼ੀ ਅਤੇ ਬਜ਼ੁਰਗਾਂ ਦੇ ਆਸ਼ੀਰਵਾਦ ਨਾਲ, ਅਸੀਂ ਤੁਹਾਨੂੰ ਸੰਗੀਤ, ਰੀਤੀ-ਰਿਵਾਜਾਂ ਅਤੇ ਆਪਸੀ ਪਿਆਰ ਨਾਲ ਭਰੇ ਇਨ੍ਹਾਂ ਦੋ ਯਾਦਗਾਰੀ ਦਿਨਾਂ ਲਈ ਸ੍ਰੀ ਗੰਗਾਨਗਰ ਵਿਖੇ ਸੱਦਾ ਦਿੰਦੇ ਹਾਂ।"
+          en: "With love, music, and blessings from our elders, join us in Sri Ganganagar as Sheelu & Suraj begin their forever.",
+          hi: "स्नेह, संगीत और बड़ों के आशीर्वाद के साथ, शीलू और सूरज के नए जीवन की शुभ शुरुआत के साक्षी बनने श्री गंगानगर पधारें।",
+          pa: "ਪਿਆਰ, ਸੰਗੀਤ ਅਤੇ ਬਜ਼ੁਰਗਾਂ ਦੇ ਆਸ਼ੀਰਵਾਦ ਨਾਲ, ਸ਼ੀਲੂ ਅਤੇ ਸੂਰਜ ਦੀ ਨਵੀਂ ਜ਼ਿੰਦਗੀ ਦੀ ਸ਼ੁਰੂਆਤ ਮੌਕੇ ਸ੍ਰੀ ਗੰਗਾਨਗਰ ਵਿਖੇ ਜ਼ਰੂਰ ਪਧਾਰੋ।"
         },
         countdownLabel: {
           en: "Counting Down to 9th February 2027",
@@ -185,6 +209,11 @@
           hours: { en: "Hours", hi: "घंटे", pa: "ਘੰਟੇ" },
           mins: { en: "Mins", hi: "मिनट", pa: "ਮਿੰਟ" },
           secs: { en: "Secs", hi: "सेकंड", pa: "ਸਕਿੰਟ" }
+        },
+        swipeHint: {
+          en: "Swipe left to explore →",
+          hi: "आगे देखने के लिए बाएँ स्वाइप करें →",
+          pa: "ਅੱਗੇ ਵੇਖਣ ਲਈ ਖੱਬੇ ਸਵਾਈਪ ਕਰੋ →"
         },
         navLabels: {
           cover: { en: "Cover & Countdown", hi: "मुखपृष्ठ व समय", pa: "ਮੁੱਖ ਪੰਨਾ ਤੇ ਕਾਊਂਟਡਾਊਨ" },
@@ -200,7 +229,6 @@
         scheduleLabel: { en: "Schedule", hi: "समय विवरण", pa: "ਸਮਾਂ ਵੇਰਵਾ" },
         dressCodeLabel: { en: "Dress Code", hi: "परिधान रंग", pa: "ਪਹਿਰਾਵੇ ਦਾ ਰੰਗ" },
         venueLabel: { en: "Venue", hi: "समारोह स्थल", pa: "ਸਥਾਨ" },
-        openMapPrefix: { en: "Open in Google Maps", hi: "गूगल मैप्स पर देखें", pa: "ਗੂਗਲ ਮੈਪਸ 'ਤੇ ਵੇਖੋ" },
         musicPlaying: { en: "Music On", hi: "संगीत चालू", pa: "ਸੰਗੀਤ ਚਾਲੂ" },
         musicPaused: { en: "Music", hi: "संगीत", pa: "ਸੰਗੀਤ" },
         musicUnavailable: {
@@ -214,9 +242,9 @@
       haldiCard: {
         caricatureFile: "caricature-haldi.jpg",
         dayBadge: {
-          en: "Day 1 • 8th February 2027",
-          hi: "पहला दिन • 8 फ़रवरी 2027",
-          pa: "ਪਹਿਲਾ ਦਿਨ • 8 ਫ਼ਰਵਰੀ 2027"
+          en: "Day 1 ✦ 8th February 2027",
+          hi: "पहला दिन ✦ 8 फ़रवरी 2027",
+          pa: "ਪਹਿਲਾ ਦਿਨ ✦ 8 ਫ਼ਰਵਰੀ 2027"
         },
         title: {
           en: "Haldi Ceremony",
@@ -239,7 +267,7 @@
           pa: "ਨੀਲੇ ਰੰਗ ਦੇ ਪਹਿਰਾਵੇ"
         },
         dressCodeNote: {
-          en: "Sky blue, royal blue, or breezy festive shades paired with floral charm",
+          en: "Sky blue, royal blue, or breezy festive shades with floral charm",
           hi: "आसमानी नीला, शाही नीला या हल्के उत्सवी नीले परिधान",
           pa: "ਅਸਮਾਨੀ ਨੀਲਾ, ਸ਼ਾਹੀ ਨੀਲਾ ਜਾਂ ਹਲਕੇ ਨੀਲੇ ਰੰਗ ਦੇ ਤਿਉਹਾਰੀ ਪਹਿਰਾਵੇ"
         },
@@ -250,9 +278,9 @@
         },
         venueKey: "preWedding",
         culturalNote: {
-          en: "Haldi is a cherished tradition symbolizing purity, radiance, and warm blessings before the wedding.",
-          hi: "हल्दी विवाह से पूर्व पवित्रता, उजास और मंगलकामनाओं का पावन उत्सव है।",
-          pa: "ਹਲਦੀ ਵਿਆਹ ਤੋਂ ਪਹਿਲਾਂ ਪਵਿੱਤਰਤਾ, ਰੌਣਕ ਅਤੇ ਸ਼ੁਭ ਅਸੀਸਾਂ ਦੀ ਪਿਆਰੀ ਰਸਮ ਹੈ।"
+          en: "A cherished tradition symbolizing purity, radiance, and warm blessings.",
+          hi: "विवाह से पूर्व पवित्रता, उजास और मंगलकामनाओं का पावन उत्सव।",
+          pa: "ਵਿਆਹ ਤੋਂ ਪਹਿਲਾਂ ਪਵਿੱਤਰਤਾ, ਰੌਣਕ ਅਤੇ ਸ਼ੁਭ ਅਸੀਸਾਂ ਦੀ ਪਿਆਰੀ ਰਸਮ।"
         }
       },
 
@@ -260,9 +288,9 @@
       mehandiCard: {
         caricatureFile: "caricature-mehandi.jpg",
         dayBadge: {
-          en: "Day 1 • 8th February 2027",
-          hi: "पहला दिन • 8 फ़रवरी 2027",
-          pa: "ਪਹਿਲਾ ਦਿਨ • 8 ਫ਼ਰਵਰੀ 2027"
+          en: "Day 1 ✦ 8th February 2027",
+          hi: "पहला दिन ✦ 8 फ़रवरी 2027",
+          pa: "ਪਹਿਲਾ ਦਿਨ ✦ 8 ਫ਼ਰਵਰੀ 2027"
         },
         title: {
           en: "Mehandi Ceremony",
@@ -285,7 +313,7 @@
           pa: "ਹਰਾ, ਪੱਤਾ ਹਰਾ ਅਤੇ ਫੁੱਲਾਂ ਵਾਲੇ ਰੰਗ"
         },
         dressCodeNote: {
-          en: "Emerald green, sage, mint, or floral ethnic wear suited for daytime celebration",
+          en: "Emerald green, sage, mint, or floral ethnic wear",
           hi: "हरे, मिंट या फ्लोरल पारंपरिक परिधान",
           pa: "ਹਰੇ, ਮਿੰਟ ਜਾਂ ਫੁੱਲਾਂ ਵਾਲੇ ਰਵਾਇਤੀ ਪਹਿਰਾਵੇ"
         },
@@ -296,9 +324,9 @@
         },
         venueKey: "preWedding",
         culturalNote: {
-          en: "Mehandi brings families together with songs, color, and wishes for a sweet, prosperous journey ahead.",
-          hi: "मेहंदी गीतों, रंगों और स्नेह के साथ परिवारों को जोड़ने वाली मंगल बेला है।",
-          pa: "ਮਹਿੰਦੀ ਗੀਤਾਂ, ਰੰਗਾਂ ਅਤੇ ਪਿਆਰ ਨਾਲ ਪਰਿਵਾਰਾਂ ਨੂੰ ਜੋੜਨ ਵਾਲੀ ਖ਼ੁਸ਼ੀ ਦੀ ਰਸਮ ਹੈ।"
+          en: "Bringing families together with songs, color, and wishes for a sweet journey.",
+          hi: "गीतों, रंगों और स्नेह के साथ परिवारों को जोड़ने वाली मंगल बेला।",
+          pa: "ਗੀਤਾਂ, ਰੰਗਾਂ ਅਤੇ ਪਿਆਰ ਨਾਲ ਪਰਿਵਾਰਾਂ ਨੂੰ ਜੋੜਨ ਵਾਲੀ ਖ਼ੁਸ਼ੀ ਦੀ ਰਸਮ।"
         }
       },
 
@@ -306,9 +334,9 @@
       sangeetCard: {
         caricatureFile: "caricature-sangeet.jpg",
         dayBadge: {
-          en: "Day 1 • 8th February 2027",
-          hi: "पहला दिन • 8 फ़रवरी 2027",
-          pa: "ਪਹਿਲਾ ਦਿਨ • 8 ਫ਼ਰਵਰੀ 2027"
+          en: "Day 1 ✦ 8th February 2027",
+          hi: "पहला दिन ✦ 8 फ़रवरी 2027",
+          pa: "ਪਹਿਲਾ ਦਿਨ ✦ 8 ਫ਼ਰਵਰੀ 2027"
         },
         title: {
           en: "Ladies Sangeet",
@@ -331,7 +359,7 @@
           pa: "ਮੈਰੂਨ, ਵਾਈਨ ਅਤੇ ਸੁਨਹਿਰੀ ਰੰਗ"
         },
         dressCodeNote: {
-          en: "Rich maroon, burgundy, or gold-accented festive outfits for an evening of music",
+          en: "Rich maroon, burgundy, or gold-accented festive outfits",
           hi: "गहरे मैरून, वाइन या सुनहरे रंग के उत्सवी परिधान",
           pa: "ਗੂੜ੍ਹੇ ਮੈਰੂਨ, ਵਾਈਨ ਜਾਂ ਸੁਨਹਿਰੀ ਰੰਗ ਦੇ ਤਿਉਹਾਰੀ ਪਹਿਰਾਵੇ"
         },
@@ -342,9 +370,9 @@
         },
         venueKey: "preWedding",
         culturalNote: {
-          en: "An evening filled with rhythm and warmth where every song celebrates love, family bonds, and new beginnings.",
-          hi: "संगीत और उमंग से सजी यह संध्या स्नेह और नए रिश्तों के स्वागत का उत्सव है।",
-          pa: "ਸੰਗੀਤ ਅਤੇ ਚਾਅ ਨਾਲ ਭਰੀ ਇਹ ਸ਼ਾਮ ਪਿਆਰ ਅਤੇ ਨਵੇਂ ਰਿਸ਼ਤਿਆਂ ਦੀ ਖ਼ੁਸ਼ੀ ਮਨਾਉਣ ਦਾ ਮੌਕਾ ਹੈ।"
+          en: "An evening of rhythm and warmth celebrating family bonds and new beginnings.",
+          hi: "संगीत और उमंग से सजी संध्या, स्नेह और नए रिश्तों के स्वागत का उत्सव।",
+          pa: "ਸੰਗੀਤ ਅਤੇ ਚਾਅ ਨਾਲ ਭਰੀ ਸ਼ਾਮ, ਪਿਆਰ ਅਤੇ ਨਵੇਂ ਰਿਸ਼ਤਿਆਂ ਦੀ ਖ਼ੁਸ਼ੀ।"
         }
       },
 
@@ -352,9 +380,9 @@
       weddingDayCard: {
         caricatureFile: "caricature-wedding.jpg",
         dayBadge: {
-          en: "Day 2 • 9th February 2027",
-          hi: "दूसरा दिन • 9 फ़रवरी 2027",
-          pa: "ਦੂਜਾ ਦਿਨ • 9 ਫ਼ਰਵਰੀ 2027"
+          en: "Day 2 ✦ 9th February 2027",
+          hi: "दूसरा दिन ✦ 9 फ़रवरी 2027",
+          pa: "ਦੂਜਾ ਦਿਨ ✦ 9 ਫ਼ਰਵਰੀ 2027"
         },
         title: {
           en: "The Wedding Day",
@@ -399,22 +427,7 @@
           hi: "पारंपरिक भारतीय व उत्सवी परिधान",
           pa: "ਰਵਾਇਤੀ ਭਾਰਤੀ ਅਤੇ ਤਿਉਹਾਰੀ ਪਹਿਰਾਵਾ"
         },
-        dressCodeNote: {
-          en: "Sarees, lehengas, suits, sherwanis, or festive formals",
-          hi: "साड़ी, लहंगा, सूट, शेरवानी या पारंपरिक परिधान",
-          pa: "ਸਾੜ੍ਹੀ, ਲਹਿੰਗਾ, ਸੂਟ, ਸ਼ੇਰਵਾਨੀ ਜਾਂ ਰਵਾਇਤੀ ਪਹਿਰਾਵਾ"
-        },
-        venueHeading: {
-          en: "Wedding Venue",
-          hi: "विवाह स्थल",
-          pa: "ਵਿਆਹ ਦਾ ਸਥਾਨ"
-        },
         venueKey: "weddingDay",
-        mapButtonText: {
-          en: "Open Akashdeep Lawns in Google Maps",
-          hi: "आकाशदीप लॉन्स — गूगल मैप्स खोलें",
-          pa: "ਆਕਾਸ਼ਦੀਪ ਲਾਅਨਜ਼ — ਗੂਗਲ ਮੈਪਸ ਖੋਲ੍ਹੋ"
-        },
         closingBlessing: {
           en: "Graced by sacred rituals and the loving presence of family and friends",
           hi: "पवित्र रस्मों और परिवार व स्नेहीजनों की उपस्थिति से शोभायमान",
@@ -425,9 +438,9 @@
       // PAGE 6 — VENUES, DIRECTIONS & LIVE SRI GANGANAGAR WEATHER
       logisticsCard: {
         badge: {
-          en: "Directions, Parking & Weather",
-          hi: "दिशा-निर्देश, पार्किंग व मौसम",
-          pa: "ਦਿਸ਼ਾ-ਨਿਰਦੇਸ਼, ਪਾਰਕਿੰਗ ਅਤੇ ਮੌਸਮ"
+          en: "Directions, Parking & Live Weather",
+          hi: "दिशा-निर्देश, पार्किंग व ताज़ा मौसम",
+          pa: "ਦਿਸ਼ਾ-ਨਿਰਦੇਸ਼, ਪਾਰਕਿੰਗ ਅਤੇ ਤਾਜ਼ਾ ਮੌਸਮ"
         },
         title: {
           en: "Venues & Sri Ganganagar Weather",
@@ -435,14 +448,14 @@
           pa: "ਸਥਾਨ ਅਤੇ ਸ੍ਰੀ ਗੰਗਾਨਗਰ ਮੌਸਮ"
         },
         weatherHeading: {
-          en: "Sri Ganganagar • 3-Day Forecast",
-          hi: "श्री गंगानगर • 3-दिवसीय मौसम",
-          pa: "ਸ੍ਰੀ ਗੰਗਾਨਗਰ • 3-ਦਿਨਾਂ ਦਾ ਮੌਸਮ"
+          en: "Sri Ganganagar ✦ Current 3-Day Forecast",
+          hi: "श्री गंगानगर ✦ वर्तमान 3-दिवसीय मौसम",
+          pa: "ਸ੍ਰੀ ਗੰਗਾਨਗਰ ✦ ਮੌਜੂਦਾ 3-ਦਿਨਾਂ ਦਾ ਮੌਸਮ"
         },
         weatherFallbackTitle: {
-          en: "Sri Ganganagar • February Weather",
-          hi: "श्री गंगानगर • फ़रवरी मौसम",
-          pa: "ਸ੍ਰੀ ਗੰਗਾਨਗਰ • ਫ਼ਰਵਰੀ ਮੌਸਮ"
+          en: "Sri Ganganagar ✦ February Weather",
+          hi: "श्री गंगानगर ✦ फ़रवरी मौसम",
+          pa: "ਸ੍ਰੀ ਗੰਗਾਨਗਰ ✦ ਫ਼ਰਵਰੀ ਮੌਸਮ"
         },
         weatherFallbackText: {
           en: "Sunny days around 23°C & cool nights around 9°C. Early mornings or late nights can see winter fog.",
@@ -462,19 +475,19 @@
         todayLabel: { en: "Today", hi: "आज", pa: "ਅੱਜ" },
         tomorrowLabel: { en: "Tomorrow", hi: "कल", pa: "ਕੱਲ੍ਹ" },
         day1Tag: {
-          en: "8th Feb • Pre-Wedding",
-          hi: "8 फ़रवरी • विवाह-पूर्व समारोह",
-          pa: "8 ਫ਼ਰਵਰੀ • ਵਿਆਹ ਤੋਂ ਪਹਿਲਾਂ"
+          en: "8th Feb | Pre-Wedding",
+          hi: "8 फ़रवरी | विवाह-पूर्व",
+          pa: "8 ਫ਼ਰਵਰੀ | ਵਿਆਹ ਤੋਂ ਪਹਿਲਾਂ"
         },
         day2Tag: {
-          en: "9th Feb • Wedding Day",
-          hi: "9 फ़रवरी • विवाह दिवस",
-          pa: "9 ਫ਼ਰਵਰੀ • ਵਿਆਹ ਦਾ ਦਿਨ"
+          en: "9th Feb | Wedding Day",
+          hi: "9 फ़रवरी | विवाह दिवस",
+          pa: "9 ਫ਼ਰਵਰੀ | ਵਿਆਹ ਦਾ ਦਿਨ"
         },
         mapLinkLabel: {
-          en: "Google Maps →",
-          hi: "गूगल मैप्स →",
-          pa: "ਗੂਗਲ ਮੈਪਸ →"
+          en: "Open Google Maps →",
+          hi: "गूगल मैप्स खोलें →",
+          pa: "ਗੂਗਲ ਮੈਪਸ ਖੋਲ੍ਹੋ →"
         },
         parkingCard: {
           heading: {
@@ -495,7 +508,7 @@
         }
       },
 
-      // PAGE 7 — YADAV FAMILY (Clean, uncluttered family & contact card)
+      // PAGE 7 — YADAV FAMILY
       contactsCard: {
         badge: {
           en: "Cordial Invitation",
@@ -528,9 +541,9 @@
           pa: "ਰੇਣੂ ਯਾਦਵ ਅਤੇ ਗਿਰਧਾਰੀ ਲਾਲ ਯਾਦਵ"
         },
         familyLine: {
-          en: "Aarush Yadav • Yadav & Bhutani Families",
-          hi: "आरुष यादव • यादव एवं भूटानी परिवार",
-          pa: "ਆਰੁਸ਼ ਯਾਦਵ • ਯਾਦਵ ਅਤੇ ਭੂਟਾਨੀ ਪਰਿਵਾਰ"
+          en: "Aarush Yadav ✿ Yadav & Bhutani Families",
+          hi: "आरुष यादव ✿ यादव एवं भूटानी परिवार",
+          pa: "ਆਰੁਸ਼ ਯਾਦਵ ✿ ਯਾਦਵ ਅਤੇ ਭੂਟਾਨੀ ਪਰਿਵਾਰ"
         },
         contactHeading: {
           en: "For Assistance & Coordination",
@@ -609,7 +622,7 @@
       </button>
 
       <div id="bottom-nav-label" class="flex-1 text-center truncate px-2">
-        <span class="text-xs font-bold uppercase tracking-wider text-stone-700">Cover & Countdown</span>
+        <span class="text-xs font-bold uppercase tracking-wider text-stone-700">Cover &amp; Countdown</span>
       </div>
 
       <button id="next-btn" type="button" aria-label="Next Card"
@@ -628,8 +641,9 @@
     let currentIndex = 0;
     let deckCards = [];
     let isPlayingMusic = false;
+    let hasSwipedOnce = false;
     let liveWeatherState = {
-      status: "loading", // "loading" | "ready" | "fallback"
+      status: "loading",
       days: [],
       hasFog: false
     };
@@ -640,24 +654,19 @@
       return obj[currentLang] || obj.en || "";
     }
 
-    // Built-in respectful Ganesh Ji gold/maroon emblem fallback
+    // Built-in Ganesh Ji gold/maroon emblem fallback
     function getGaneshFallbackSVG() {
       return `
         <svg viewBox="0 0 64 64" class="w-9 h-9 mx-auto drop-shadow-2xs" aria-label="Shree Ganesh">
           <circle cx="32" cy="32" r="29" fill="#fffbeb" stroke="#d97706" stroke-width="2"/>
           <circle cx="32" cy="32" r="24" fill="none" stroke="#9f1239" stroke-width="0.9" stroke-dasharray="2.5 2"/>
-          <!-- Crown -->
           <path d="M24 21 L32 11 L40 21 Z" fill="#d97706"/>
           <circle cx="32" cy="10" r="2" fill="#9f1239"/>
-          <!-- Ears -->
           <ellipse cx="19" cy="29" rx="5.5" ry="7.5" fill="#f59e0b" opacity="0.85"/>
           <ellipse cx="45" cy="29" rx="5.5" ry="7.5" fill="#f59e0b" opacity="0.85"/>
-          <!-- Face & Trunk -->
           <path d="M23 23 C23 19, 41 19, 41 23 C41 31, 36 35, 34 38 C32 42, 34 46, 38 45 C40 44.5, 40 42, 38.5 41.5"
                 fill="none" stroke="#9f1239" stroke-width="2.6" stroke-linecap="round"/>
-          <!-- Tilak -->
           <line x1="32" y1="21" x2="32" y2="25.5" stroke="#dc2626" stroke-width="2" stroke-linecap="round"/>
-          <!-- Eyes -->
           <circle cx="27.5" cy="27.5" r="1.4" fill="#4a0e1a"/>
           <circle cx="36.5" cy="27.5" r="1.4" fill="#4a0e1a"/>
         </svg>
@@ -678,8 +687,8 @@
     // Floral SVG icon for Haldi dress code
     function getHaldiFlowerSVG() {
       return `
-        <div class="w-11 h-11 rounded-2xl shrink-0 bg-gradient-to-br from-sky-100 via-blue-200 to-amber-100 border border-sky-300 shadow-xs flex items-center justify-center">
-          <svg viewBox="0 0 48 48" class="w-8 h-8">
+        <div class="w-10 h-10 rounded-2xl shrink-0 bg-gradient-to-br from-sky-100 via-blue-200 to-amber-100 border border-sky-300 shadow-xs flex items-center justify-center">
+          <svg viewBox="0 0 48 48" class="w-7 h-7">
             <g fill="#2563eb" opacity="0.9">
               <ellipse cx="24" cy="11" rx="5.5" ry="8" />
               <ellipse cx="24" cy="37" rx="5.5" ry="8" />
@@ -698,11 +707,11 @@
       `;
     }
 
-    // Ornate SVG Monogram Fallback if couple.jpg / couple.gif isn't uploaded yet
+    // Snug circular S & S Monogram Fallback (zero oversized empty oval padding)
     function getMonogramFallbackSVG() {
       return `
-        <div class="w-full h-full flex flex-col items-center justify-center p-4 bg-gradient-to-b from-[#fff7e6] via-[#fde8c8] to-[#f9d7a8]">
-          <svg viewBox="0 0 240 240" class="w-36 h-36 drop-shadow-xs">
+        <div class="w-full h-full flex items-center justify-center p-2 bg-gradient-to-b from-[#fff7e6] via-[#fde8c8] to-[#f9d7a8]">
+          <svg viewBox="0 0 180 180" class="w-full h-full drop-shadow-2xs">
             <defs>
               <linearGradient id="festiveGold" x1="0%" y1="0%" x2="100%" y2="100%">
                 <stop offset="0%" stop-color="#d97706" />
@@ -710,25 +719,24 @@
                 <stop offset="100%" stop-color="#78350f" />
               </linearGradient>
             </defs>
-            <circle cx="120" cy="120" r="106" fill="none" stroke="url(#festiveGold)" stroke-width="2.2" stroke-dasharray="5 4"/>
-            <circle cx="120" cy="120" r="96" fill="#fffdf8" stroke="url(#festiveGold)" stroke-width="3"/>
-            <circle cx="120" cy="120" r="88" fill="none" stroke="#d97706" stroke-width="1" opacity="0.55"/>
-            <text x="120" y="132" text-anchor="middle" font-family="Cormorant Garamond, serif" font-size="62" font-weight="700" fill="url(#festiveGold)">S &amp; S</text>
-            <text x="120" y="164" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="10" font-weight="700" letter-spacing="3" fill="#7c1d2e">08 • 09 FEB 2027</text>
+            <circle cx="90" cy="90" r="82" fill="#fffdf8" stroke="url(#festiveGold)" stroke-width="2.5"/>
+            <circle cx="90" cy="90" r="75" fill="none" stroke="#d97706" stroke-width="1" stroke-dasharray="3 3" opacity="0.75"/>
+            <text x="90" y="96" text-anchor="middle" font-family="Cormorant Garamond, serif" font-size="48" font-weight="700" fill="url(#festiveGold)">S &amp; S</text>
+            <text x="90" y="122" text-anchor="middle" font-family="Plus Jakarta Sans, sans-serif" font-size="9" font-weight="700" letter-spacing="2" fill="#7c1d2e">08 ✦ 09 FEB 2027</text>
           </svg>
         </div>
       `;
     }
 
-    // Optional hidden-until-uploaded occasion caricature strip for Pages 2-5
+    // Full-body vertical portrait caricature frame (aspect-[3/4] + object-contain prevents chest/torso/back cropping)
     function getOccasionCaricatureHTML(filename, altText, borderClass) {
       if (!filename) return "";
       return `
-        <div class="hidden mx-auto w-24 h-24 rounded-2xl overflow-hidden border-2 ${borderClass} shadow-md bg-white/80 shrink-0">
+        <div class="hidden mx-auto w-[132px] sm:w-[144px] aspect-[3/4] rounded-2xl overflow-hidden border-2 ${borderClass} shadow-md bg-white/85 p-1 shrink-0">
           <img
             src="${filename}"
             alt="${altText}"
-            class="w-full h-full object-cover object-top"
+            class="w-full h-full object-contain object-center rounded-xl"
             onload="this.parentElement.classList.remove('hidden')"
             onerror="this.parentElement.remove()"
           />
@@ -785,14 +793,16 @@
       };
     }
 
-    function formatForecastDayLabel(dateStr, index) {
+    function formatForecastDayWithDate(dateStr, index) {
       const c = WEDDING_CONFIG.logisticsCard;
-      if (index === 0) return t(c.todayLabel);
-      if (index === 1) return t(c.tomorrowLabel);
       try {
         const dt = new Date(dateStr + "T12:00:00");
         const locale = currentLang === "hi" ? "hi-IN" : currentLang === "pa" ? "pa-IN" : "en-IN";
-        return dt.toLocaleDateString(locale, { weekday: "short" });
+        const shortDate = dt.toLocaleDateString(locale, { day: "numeric", month: "short" });
+        if (index === 0) return `${t(c.todayLabel)} (${shortDate})`;
+        if (index === 1) return `${t(c.tomorrowLabel)} (${shortDate})`;
+        const weekday = dt.toLocaleDateString(locale, { weekday: "short" });
+        return `${weekday} (${shortDate})`;
       } catch (e) {
         return dateStr;
       }
@@ -803,8 +813,8 @@
 
       if (liveWeatherState.status === "ready" && liveWeatherState.days.length > 0) {
         const cols = liveWeatherState.days.map((d, idx) => `
-          <div class="bg-teal-50/90 rounded-xl p-2 text-center border border-teal-200/80">
-            <p class="text-[10px] font-bold text-teal-900 truncate">${formatForecastDayLabel(d.date, idx)}</p>
+          <div class="bg-teal-50/90 rounded-xl p-1.5 text-center border border-teal-200/80">
+            <p class="text-[10px] font-bold text-teal-950 truncate">${formatForecastDayWithDate(d.date, idx)}</p>
             <div class="text-base my-0.5 leading-none">${d.icon}</div>
             <p class="text-xs font-bold text-stone-900">${d.max}° / ${d.min}°</p>
             <p class="text-[10px] font-medium text-stone-600 truncate">${t(d.label)}</p>
@@ -831,7 +841,6 @@
         `;
       }
 
-      // Clean fallback if offline or API unreachable
       return `
         <div class="bg-white/95 rounded-2xl p-3 border border-teal-300 shadow-2xs">
           <p class="text-[10px] uppercase tracking-wider font-bold text-teal-900">🌤️ ${t(c.weatherFallbackTitle)}</p>
@@ -886,10 +895,16 @@
     function renderCardHTML(card) {
       const u = WEDDING_CONFIG.ui;
 
-      // PAGE 1: Cover & Countdown with Ganesh Ji Icon/GIF + Couple Caricature
+      // PAGE 1: Cover & Countdown
       if (card.type === "cover") {
+        const swipeCueHTML = hasSwipedOnce ? "" : `
+          <p id="swipe-hint-pill" class="text-center text-[10px] font-bold tracking-wide text-[#7c1d2e]/85 transition-opacity duration-300">
+            ${t(u.swipeHint)}
+          </p>
+        `;
+
         return `
-          <div class="w-full h-full ornate-frame flex flex-col justify-between p-5 pt-2.5 pb-4 overflow-y-auto card-scroll"
+          <div class="w-full h-full ornate-frame flex flex-col justify-between p-4 pt-2 pb-3 overflow-y-auto card-scroll"
                style="background: linear-gradient(165deg, #fff5e4 0%, #fde2b8 38%, #f8c6d0 76%, #f3b391 100%); color: #5c1421;">
             <div class="petal text-amber-500/80 text-sm" style="left: 10%; animation-duration: 7.5s; animation-delay: 0s;">✿</div>
             <div class="petal text-rose-500/70 text-xs" style="left: 46%; animation-duration: 9.2s; animation-delay: 2s;">❀</div>
@@ -901,7 +916,6 @@
                 ${t(u.auspiciousLine)}
               </div>
 
-              <!-- Ganesh Ji Icon / GIF right below With Divine Blessings -->
               <div class="mt-1 flex justify-center">
                 <img
                   src="${WEDDING_CONFIG.ganeshFiles[0]}"
@@ -912,7 +926,7 @@
                 />
               </div>
 
-              <h1 class="font-serif-wedding text-4xl sm:text-[40px] font-bold text-[#4a0e1a] leading-tight mt-0.5">
+              <h1 class="font-serif-wedding gold-sheen text-3xl sm:text-[34px] font-bold text-[#4a0e1a] leading-tight mt-0.5">
                 ${t(u.coupleNames)}
               </h1>
               <p class="text-xs font-semibold text-[#6b1929]">
@@ -920,24 +934,24 @@
               </p>
             </div>
 
-            <!-- Center Caricature / Monogram -->
-            <div class="relative z-10 my-1.5 mx-auto w-full max-w-[215px] aspect-square rounded-[26px] overflow-hidden border-2 border-amber-500/75 shadow-lg bg-[#fff8ed]">
+            <!-- Center Caricature / Snug Crest Fallback -->
+            <div class="relative z-10 my-1 mx-auto w-[185px] sm:w-[200px] aspect-[4/5] rounded-[24px] overflow-hidden border-2 border-amber-500/80 shadow-lg bg-[#fff8ed] p-1">
               <img
                 src="${WEDDING_CONFIG.coverMediaPrimary}"
                 alt="${t(u.coupleNames)}"
-                class="w-full h-full object-cover object-top"
+                class="w-full h-full object-contain object-center rounded-[19px]"
                 onerror="this.onerror=null; this.src='${WEDDING_CONFIG.coverMediaSecondary}'; this.onerror=function(){ this.parentElement.innerHTML = getMonogramFallbackSVG(); };"
               />
             </div>
 
-            <!-- Invitation Note & Countdown -->
-            <div class="relative z-10 space-y-2">
+            <!-- Invitation Note, Marigold-Glow Countdown & Swipe Hint -->
+            <div class="relative z-10 space-y-1.5">
               <p class="text-[11px] leading-snug text-center font-medium text-[#4a121d] bg-white/75 backdrop-blur-xs rounded-2xl px-3 py-1.5 border border-white/70">
                 ${t(u.coverStory)}
               </p>
 
-              <div class="bg-white/90 backdrop-blur-md rounded-2xl p-2 border border-amber-400/70 shadow-xs">
-                <p class="text-[10px] uppercase tracking-[0.16em] text-center font-bold text-[#7c1d2e] mb-1">
+              <div class="bg-white/92 backdrop-blur-md rounded-2xl p-2 border border-amber-400 shadow-[0_0_18px_rgba(245,158,11,0.28)]">
+                <p class="text-[10px] uppercase tracking-[0.12em] text-center font-bold text-[#7c1d2e] mb-1">
                   ${t(u.countdownLabel)}
                 </p>
                 <div class="grid grid-cols-4 gap-1.5 text-center">
@@ -959,6 +973,8 @@
                   </div>
                 </div>
               </div>
+
+              ${swipeCueHTML}
             </div>
           </div>
         `;
@@ -970,14 +986,14 @@
         const venue = WEDDING_CONFIG.venues[c.venueKey];
 
         return `
-          <div class="w-full h-full ornate-frame flex flex-col justify-between p-5 pt-3 pb-4 overflow-y-auto card-scroll"
+          <div class="w-full h-full ornate-frame flex flex-col justify-between p-4 pt-2.5 pb-3.5 overflow-y-auto card-scroll"
                style="background: linear-gradient(165deg, #dbeafe 0%, #93c5fd 48%, #fde68a 100%); color: #1e3a8a;">
 
             <div class="relative z-10 text-center">
               <span class="inline-block px-3 py-0.5 rounded-full text-[11px] font-bold bg-white/85 text-blue-900 border border-blue-300 shadow-2xs">
                 ${t(c.dayBadge)}
               </span>
-              <h2 class="font-serif-wedding text-3xl sm:text-4xl font-bold mt-1 leading-tight text-blue-950">
+              <h2 class="font-serif-wedding gold-sheen text-3xl sm:text-[34px] font-bold mt-1 leading-tight text-blue-950">
                 ${t(c.title)}
               </h2>
               <p class="text-xs font-medium text-blue-900/85 mt-0.5 px-2">
@@ -987,17 +1003,17 @@
 
             ${getOccasionCaricatureHTML(c.caricatureFile, t(c.title), "border-blue-300")}
 
-            <div class="relative z-10 space-y-2 my-1.5">
+            <div class="relative z-10 space-y-2 my-1">
               <div class="bg-white/90 backdrop-blur-md rounded-2xl p-2.5 border border-blue-200 shadow-2xs flex items-center gap-2.5">
                 <span class="w-8 h-8 rounded-xl flex items-center justify-center text-base bg-blue-100 text-blue-800 shrink-0">🕒</span>
                 <div>
                   <p class="text-[10px] uppercase tracking-wider font-bold text-blue-800/75">${t(u.scheduleLabel)}</p>
-                  <p class="text-sm font-bold text-stone-900">${t(c.time)}</p>
+                  <p class="text-xs sm:text-sm font-bold text-stone-900">${t(c.time)}</p>
                 </div>
               </div>
 
               <div class="bg-white/95 backdrop-blur-md rounded-2xl p-2.5 border border-blue-200 shadow-2xs">
-                <div class="flex items-start gap-3">
+                <div class="flex items-start gap-2.5">
                   ${getHaldiFlowerSVG()}
                   <div class="flex-1">
                     <div class="flex items-center justify-between gap-1">
@@ -1006,28 +1022,16 @@
                         ${t(c.themeTag)}
                       </span>
                     </div>
-                    <p class="text-sm font-bold text-stone-900 mt-0.5">${t(c.dressCodeTitle)}</p>
-                    <p class="text-xs text-stone-600 mt-0.5 leading-snug">${t(c.dressCodeNote)}</p>
+                    <p class="text-xs sm:text-sm font-bold text-stone-900 mt-0.5">${t(c.dressCodeTitle)}</p>
+                    <p class="text-[11px] text-stone-600 mt-0.5 leading-snug">${t(c.dressCodeNote)}</p>
                   </div>
                 </div>
               </div>
 
-              <div class="bg-white/90 backdrop-blur-md rounded-2xl p-2.5 border border-blue-200 shadow-2xs">
-                <div class="flex items-start gap-2.5">
-                  <span class="w-8 h-8 rounded-xl flex items-center justify-center text-base bg-blue-100 text-blue-800 shrink-0 mt-0.5">📍</span>
-                  <div class="flex-1">
-                    <p class="text-[10px] uppercase tracking-wider font-bold text-blue-800/75">${t(u.venueLabel)}</p>
-                    <p class="text-sm font-bold text-stone-900">${t(venue.name)}</p>
-                    <p class="text-xs text-stone-600 leading-snug mt-0.5">${t(venue.address)}</p>
-                  </div>
-                </div>
-                <a href="${venue.mapUrl}" target="_blank" rel="noopener noreferrer"
-                   class="mt-2 w-full py-2 px-3 rounded-xl bg-blue-700 hover:bg-blue-800 text-white text-xs font-semibold flex items-center justify-center gap-1.5 shadow-xs transition active:scale-98">
-                  <span>${t(venue.name)} • ${t(u.openMapPrefix)}</span>
-                  <svg class="w-3.5 h-3.5 shrink-0" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
-                    <path stroke-linecap="round" stroke-linejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
-                  </svg>
-                </a>
+              <!-- Compact Single-Line Venue Badge -->
+              <div class="bg-white/90 backdrop-blur-md rounded-2xl px-3 py-2 border border-blue-200 shadow-2xs flex items-center gap-2">
+                <span class="text-sm shrink-0">📍</span>
+                <p class="text-xs font-bold text-stone-900 truncate">${t(venue.name)}</p>
               </div>
             </div>
 
@@ -1044,14 +1048,14 @@
         const venue = WEDDING_CONFIG.venues[c.venueKey];
 
         return `
-          <div class="w-full h-full ornate-frame flex flex-col justify-between p-5 pt-3 pb-4 overflow-y-auto card-scroll"
+          <div class="w-full h-full ornate-frame flex flex-col justify-between p-4 pt-2.5 pb-3.5 overflow-y-auto card-scroll"
                style="background: linear-gradient(165deg, #a7f3d0 0%, #6ee7b7 45%, #fde047 100%); color: #064e3b;">
 
             <div class="relative z-10 text-center">
               <span class="inline-block px-3 py-0.5 rounded-full text-[11px] font-bold bg-white/85 text-emerald-950 border border-emerald-400 shadow-2xs">
                 ${t(c.dayBadge)}
               </span>
-              <h2 class="font-serif-wedding text-3xl sm:text-4xl font-bold mt-1 leading-tight text-emerald-950">
+              <h2 class="font-serif-wedding gold-sheen text-3xl sm:text-[34px] font-bold mt-1 leading-tight text-emerald-950">
                 ${t(c.title)}
               </h2>
               <p class="text-xs font-medium text-emerald-900/90 mt-0.5 px-2">
@@ -1061,18 +1065,18 @@
 
             ${getOccasionCaricatureHTML(c.caricatureFile, t(c.title), "border-emerald-400")}
 
-            <div class="relative z-10 space-y-2 my-1.5">
+            <div class="relative z-10 space-y-2 my-1">
               <div class="bg-white/90 backdrop-blur-md rounded-2xl p-2.5 border border-emerald-300 shadow-2xs flex items-center gap-2.5">
                 <span class="w-8 h-8 rounded-xl flex items-center justify-center text-base bg-emerald-100 text-emerald-900 shrink-0">🕒</span>
                 <div>
                   <p class="text-[10px] uppercase tracking-wider font-bold text-emerald-800/75">${t(u.scheduleLabel)}</p>
-                  <p class="text-sm font-bold text-stone-900">${t(c.time)}</p>
+                  <p class="text-xs sm:text-sm font-bold text-stone-900">${t(c.time)}</p>
                 </div>
               </div>
 
               <div class="bg-white/95 backdrop-blur-md rounded-2xl p-2.5 border border-emerald-300 shadow-2xs">
-                <div class="flex items-start gap-3">
-                  <div class="w-10 h-10 rounded-full shrink-0 border-2 border-white shadow-sm mt-0.5 flex items-center justify-center bg-gradient-to-br from-emerald-600 to-amber-400 text-white text-base">
+                <div class="flex items-start gap-2.5">
+                  <div class="w-9 h-9 rounded-full shrink-0 border-2 border-white shadow-sm mt-0.5 flex items-center justify-center bg-gradient-to-br from-emerald-600 to-amber-400 text-white text-sm">
                     🌿
                   </div>
                   <div class="flex-1">
@@ -1082,28 +1086,16 @@
                         ${t(c.themeTag)}
                       </span>
                     </div>
-                    <p class="text-sm font-bold text-stone-900 mt-0.5">${t(c.dressCodeTitle)}</p>
-                    <p class="text-xs text-stone-600 mt-0.5 leading-snug">${t(c.dressCodeNote)}</p>
+                    <p class="text-xs sm:text-sm font-bold text-stone-900 mt-0.5">${t(c.dressCodeTitle)}</p>
+                    <p class="text-[11px] text-stone-600 mt-0.5 leading-snug">${t(c.dressCodeNote)}</p>
                   </div>
                 </div>
               </div>
 
-              <div class="bg-white/90 backdrop-blur-md rounded-2xl p-2.5 border border-emerald-300 shadow-2xs">
-                <div class="flex items-start gap-2.5">
-                  <span class="w-8 h-8 rounded-xl flex items-center justify-center text-base bg-emerald-100 text-emerald-900 shrink-0 mt-0.5">📍</span>
-                  <div class="flex-1">
-                    <p class="text-[10px] uppercase tracking-wider font-bold text-emerald-800/75">${t(u.venueLabel)}</p>
-                    <p class="text-sm font-bold text-stone-900">${t(venue.name)}</p>
-                    <p class="text-xs text-stone-600 leading-snug mt-0.5">${t(venue.address)}</p>
-                  </div>
-                </div>
-                <a href="${venue.mapUrl}" target="_blank" rel="noopener noreferrer"
-                   class="mt-2 w-full py-2 px-3 rounded-xl bg-emerald-700 hover:bg-emerald-800 text-white text-xs font-semibold flex items-center justify-center gap-1.5 shadow-xs transition active:scale-98">
-                  <span>${t(venue.name)} • ${t(u.openMapPrefix)}</span>
-                  <svg class="w-3.5 h-3.5 shrink-0" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
-                    <path stroke-linecap="round" stroke-linejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
-                  </svg>
-                </a>
+              <!-- Compact Single-Line Venue Badge -->
+              <div class="bg-white/90 backdrop-blur-md rounded-2xl px-3 py-2 border border-emerald-300 shadow-2xs flex items-center gap-2">
+                <span class="text-sm shrink-0">📍</span>
+                <p class="text-xs font-bold text-stone-900 truncate">${t(venue.name)}</p>
               </div>
             </div>
 
@@ -1120,14 +1112,14 @@
         const venue = WEDDING_CONFIG.venues[c.venueKey];
 
         return `
-          <div class="w-full h-full ornate-frame flex flex-col justify-between p-5 pt-3 pb-4 overflow-y-auto card-scroll"
+          <div class="w-full h-full ornate-frame flex flex-col justify-between p-4 pt-2.5 pb-3.5 overflow-y-auto card-scroll"
                style="background: linear-gradient(165deg, #fecdd3 0%, #fda4af 42%, #fde68a 100%); color: #4c0519;">
 
             <div class="relative z-10 text-center">
               <span class="inline-block px-3 py-0.5 rounded-full text-[11px] font-bold bg-white/85 text-rose-950 border border-rose-300 shadow-2xs">
                 ${t(c.dayBadge)}
               </span>
-              <h2 class="font-serif-wedding text-3xl sm:text-4xl font-bold mt-1 leading-tight text-rose-950">
+              <h2 class="font-serif-wedding gold-sheen text-3xl sm:text-[34px] font-bold mt-1 leading-tight text-rose-950">
                 ${t(c.title)}
               </h2>
               <p class="text-xs font-medium text-rose-900/90 mt-0.5 px-2">
@@ -1137,18 +1129,18 @@
 
             ${getOccasionCaricatureHTML(c.caricatureFile, t(c.title), "border-rose-300")}
 
-            <div class="relative z-10 space-y-2 my-1.5">
+            <div class="relative z-10 space-y-2 my-1">
               <div class="bg-white/90 backdrop-blur-md rounded-2xl p-2.5 border border-rose-300 shadow-2xs flex items-center gap-2.5">
                 <span class="w-8 h-8 rounded-xl flex items-center justify-center text-base bg-rose-100 text-rose-900 shrink-0">🕒</span>
                 <div>
                   <p class="text-[10px] uppercase tracking-wider font-bold text-rose-800/75">${t(u.scheduleLabel)}</p>
-                  <p class="text-sm font-bold text-stone-900">${t(c.time)}</p>
+                  <p class="text-xs sm:text-sm font-bold text-stone-900">${t(c.time)}</p>
                 </div>
               </div>
 
               <div class="bg-white/95 backdrop-blur-md rounded-2xl p-2.5 border border-rose-300 shadow-2xs">
-                <div class="flex items-start gap-3">
-                  <div class="w-10 h-10 rounded-full shrink-0 border-2 border-white shadow-sm mt-0.5 flex items-center justify-center bg-gradient-to-br from-rose-900 to-amber-500 text-white text-base">
+                <div class="flex items-start gap-2.5">
+                  <div class="w-9 h-9 rounded-full shrink-0 border-2 border-white shadow-sm mt-0.5 flex items-center justify-center bg-gradient-to-br from-rose-900 to-amber-500 text-white text-sm">
                     🎶
                   </div>
                   <div class="flex-1">
@@ -1158,28 +1150,16 @@
                         ${t(c.themeTag)}
                       </span>
                     </div>
-                    <p class="text-sm font-bold text-stone-900 mt-0.5">${t(c.dressCodeTitle)}</p>
-                    <p class="text-xs text-stone-600 mt-0.5 leading-snug">${t(c.dressCodeNote)}</p>
+                    <p class="text-xs sm:text-sm font-bold text-stone-900 mt-0.5">${t(c.dressCodeTitle)}</p>
+                    <p class="text-[11px] text-stone-600 mt-0.5 leading-snug">${t(c.dressCodeNote)}</p>
                   </div>
                 </div>
               </div>
 
-              <div class="bg-white/90 backdrop-blur-md rounded-2xl p-2.5 border border-rose-300 shadow-2xs">
-                <div class="flex items-start gap-2.5">
-                  <span class="w-8 h-8 rounded-xl flex items-center justify-center text-base bg-rose-100 text-rose-900 shrink-0 mt-0.5">📍</span>
-                  <div class="flex-1">
-                    <p class="text-[10px] uppercase tracking-wider font-bold text-rose-800/75">${t(u.venueLabel)}</p>
-                    <p class="text-sm font-bold text-stone-900">${t(venue.name)}</p>
-                    <p class="text-xs text-stone-600 leading-snug mt-0.5">${t(venue.address)}</p>
-                  </div>
-                </div>
-                <a href="${venue.mapUrl}" target="_blank" rel="noopener noreferrer"
-                   class="mt-2 w-full py-2 px-3 rounded-xl bg-rose-900 hover:bg-rose-950 text-white text-xs font-semibold flex items-center justify-center gap-1.5 shadow-xs transition active:scale-98">
-                  <span>${t(venue.name)} • ${t(u.openMapPrefix)}</span>
-                  <svg class="w-3.5 h-3.5 shrink-0" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
-                    <path stroke-linecap="round" stroke-linejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
-                  </svg>
-                </a>
+              <!-- Compact Single-Line Venue Badge -->
+              <div class="bg-white/90 backdrop-blur-md rounded-2xl px-3 py-2 border border-rose-300 shadow-2xs flex items-center gap-2">
+                <span class="text-sm shrink-0">📍</span>
+                <p class="text-xs font-bold text-stone-900 truncate">${t(venue.name)}</p>
               </div>
             </div>
 
@@ -1195,21 +1175,21 @@
         const c = WEDDING_CONFIG.weddingDayCard;
         const venue = WEDDING_CONFIG.venues[c.venueKey];
         const scheduleRows = c.schedule.map((item, index) => `
-          <div class="flex items-center justify-between py-1.5 border-b border-amber-200/80 last:border-none text-xs gap-2">
+          <div class="flex items-center justify-between py-1 border-b border-amber-200/80 last:border-none text-xs gap-2">
             <span class="font-bold text-stone-900">${index + 1}. ${t(item.name)}</span>
-            <span class="px-2 py-0.5 rounded-md bg-amber-100 text-amber-950 font-bold text-[11px] shrink-0">${t(item.time)}</span>
+            <span class="px-2 py-0.5 rounded-md bg-amber-100 text-amber-950 font-bold text-[10px] shrink-0">${t(item.time)}</span>
           </div>
         `).join("");
 
         return `
-          <div class="w-full h-full ornate-frame flex flex-col justify-between p-5 pt-3 pb-4 overflow-y-auto card-scroll"
+          <div class="w-full h-full ornate-frame flex flex-col justify-between p-4 pt-2.5 pb-3.5 overflow-y-auto card-scroll shadow-[inset_0_0_24px_rgba(245,158,11,0.28)]"
                style="background: linear-gradient(165deg, #fef08a 0%, #fde68a 45%, #fbcfe8 100%); color: #5c1421;">
 
             <div class="relative z-10 text-center">
-              <span class="inline-block px-3 py-0.5 rounded-full text-[11px] font-bold bg-white/85 text-[#5c1421] border border-amber-400 shadow-2xs">
+              <span class="inline-block px-3 py-0.5 rounded-full text-[11px] font-bold bg-[#7c1d2e] text-amber-50 border border-amber-300 shadow-2xs">
                 ${t(c.dayBadge)}
               </span>
-              <h2 class="font-serif-wedding text-3xl sm:text-4xl font-bold text-[#4a0e1a] mt-1 leading-tight">
+              <h2 class="font-serif-wedding gold-sheen text-3xl sm:text-[34px] font-bold text-[#4a0e1a] mt-1 leading-tight">
                 ${t(c.title)}
               </h2>
               <p class="text-xs font-medium text-[#6b1929]/90">${t(c.subtitle)}</p>
@@ -1217,34 +1197,26 @@
 
             ${getOccasionCaricatureHTML(c.caricatureFile, t(c.title), "border-amber-400")}
 
-            <div class="relative z-10 space-y-2 my-1.5">
+            <div class="relative z-10 space-y-1.5 my-1">
               <div class="bg-white/95 backdrop-blur-md rounded-2xl p-2.5 border border-amber-300 shadow-2xs">
                 <p class="text-[10px] uppercase tracking-wider font-bold text-amber-900/80 mb-0.5">${t(c.functionsHeading)}</p>
                 <div>${scheduleRows}</div>
               </div>
 
-              <div class="bg-white/90 backdrop-blur-md rounded-2xl p-2.5 border border-amber-300 flex items-center gap-2.5">
-                <div class="w-9 h-9 rounded-full shrink-0 border-2 border-white shadow-xs flex items-center justify-center bg-gradient-to-br from-[#7c1d2e] to-amber-500 text-white text-sm">
+              <div class="bg-white/90 backdrop-blur-md rounded-2xl p-2 border border-amber-300 flex items-center gap-2.5">
+                <div class="w-8 h-8 rounded-full shrink-0 border border-white shadow-2xs flex items-center justify-center bg-gradient-to-br from-[#7c1d2e] to-amber-500 text-white text-xs">
                   🪔
                 </div>
                 <div>
                   <p class="text-[10px] uppercase tracking-wider font-bold text-amber-900/80">${t(c.attireHeading)}</p>
                   <p class="text-xs font-bold text-stone-900">${t(c.dressCodeTitle)}</p>
-                  <p class="text-[11px] text-stone-600 leading-snug">${t(c.dressCodeNote)}</p>
                 </div>
               </div>
 
-              <div class="bg-white/95 backdrop-blur-md rounded-2xl p-2.5 border border-amber-300 shadow-2xs">
-                <p class="text-[10px] uppercase tracking-wider font-bold text-amber-900/80">${t(c.venueHeading)}</p>
-                <p class="text-sm font-bold text-stone-900 mt-0.5">${t(venue.name)}</p>
-                <p class="text-[11px] text-stone-600 leading-snug mt-0.5">${t(venue.address)}</p>
-                <a href="${venue.mapUrl}" target="_blank" rel="noopener noreferrer"
-                   class="mt-2 w-full py-2 px-3 rounded-xl bg-[#7c1d2e] hover:bg-[#5c1421] text-white text-xs font-semibold flex items-center justify-center gap-1.5 shadow-xs transition active:scale-98">
-                  <span>${t(c.mapButtonText)}</span>
-                  <svg class="w-3.5 h-3.5 shrink-0" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
-                    <path stroke-linecap="round" stroke-linejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
-                  </svg>
-                </a>
+              <!-- Compact Single-Line Venue Badge -->
+              <div class="bg-white/95 backdrop-blur-md rounded-2xl px-3 py-2 border border-amber-300 shadow-2xs flex items-center gap-2">
+                <span class="text-sm shrink-0">📍</span>
+                <p class="text-xs font-bold text-stone-900 truncate">${t(venue.name)}</p>
               </div>
             </div>
 
@@ -1262,54 +1234,50 @@
         const v2 = WEDDING_CONFIG.venues.weddingDay;
 
         return `
-          <div class="w-full h-full ornate-frame flex flex-col justify-between p-5 pt-3 pb-4 overflow-y-auto card-scroll"
+          <div class="w-full h-full ornate-frame flex flex-col justify-between p-4 pt-2.5 pb-3.5 overflow-y-auto card-scroll"
                style="background: linear-gradient(165deg, #99f6e4 0%, #bae6fd 50%, #fde68a 100%); color: #134e4a;">
 
             <div class="relative z-10 text-center">
               <span class="inline-block px-3 py-0.5 rounded-full text-[10px] font-bold bg-white/85 text-teal-950 border border-teal-300 shadow-2xs">
                 ${t(c.badge)}
               </span>
-              <h2 class="font-serif-wedding text-3xl font-bold text-teal-950 mt-1">
+              <h2 class="font-serif-wedding gold-sheen text-3xl font-bold text-teal-950 mt-1">
                 ${t(c.title)}
               </h2>
             </div>
 
-            <div class="relative z-10 space-y-2 my-1.5">
-              <!-- Live 3-Day Sri Ganganagar Forecast -->
+            <div class="relative z-10 space-y-2 my-1">
+              <!-- Live 3-Day Sri Ganganagar Forecast with Exact Dates -->
               <div id="sgnr-weather-slot">
                 ${renderWeatherBoxHTML()}
               </div>
 
-              <!-- Venue Map Cards -->
-              <div class="grid grid-cols-2 gap-2">
+              <!-- Full Venue Cards with Addresses & Google Maps Links -->
+              <div class="space-y-1.5">
                 <a href="${v1.mapUrl}" target="_blank" rel="noopener noreferrer"
-                   class="bg-white/95 hover:bg-white rounded-2xl p-2.5 border border-teal-300 shadow-2xs flex flex-col justify-between transition active:scale-95">
-                  <div>
-                    <span class="text-[10px] font-bold text-teal-800 block">${t(c.day1Tag)}</span>
-                    <p class="text-xs font-bold text-stone-900 mt-0.5 leading-snug">${t(v1.name)}</p>
-                    <p class="text-[10px] text-stone-600 mt-0.5 leading-snug">${t(v1.shortLoc)}</p>
+                   class="block bg-white/95 hover:bg-white rounded-2xl p-2.5 border border-teal-300 shadow-2xs transition active:scale-98">
+                  <div class="flex items-center justify-between gap-2">
+                    <span class="text-[10px] font-bold text-teal-800">${t(c.day1Tag)}</span>
+                    <span class="text-[11px] font-bold text-teal-900 shrink-0">${t(c.mapLinkLabel)}</span>
                   </div>
-                  <span class="mt-1.5 inline-flex items-center gap-1 text-[11px] font-bold text-teal-900">
-                    ${t(c.mapLinkLabel)}
-                  </span>
+                  <p class="text-xs font-bold text-stone-900 mt-0.5">${t(v1.name)}</p>
+                  <p class="text-[10px] text-stone-600 leading-snug mt-0.5">${t(v1.address)}</p>
                 </a>
 
                 <a href="${v2.mapUrl}" target="_blank" rel="noopener noreferrer"
-                   class="bg-white/95 hover:bg-white rounded-2xl p-2.5 border border-teal-300 shadow-2xs flex flex-col justify-between transition active:scale-95">
-                  <div>
-                    <span class="text-[10px] font-bold text-[#7c1d2e] block">${t(c.day2Tag)}</span>
-                    <p class="text-xs font-bold text-stone-900 mt-0.5 leading-snug">${t(v2.name)}</p>
-                    <p class="text-[10px] text-stone-600 mt-0.5 leading-snug">${t(v2.shortLoc)}</p>
+                   class="block bg-white/95 hover:bg-white rounded-2xl p-2.5 border border-teal-300 shadow-2xs transition active:scale-98">
+                  <div class="flex items-center justify-between gap-2">
+                    <span class="text-[10px] font-bold text-[#7c1d2e]">${t(c.day2Tag)}</span>
+                    <span class="text-[11px] font-bold text-teal-900 shrink-0">${t(c.mapLinkLabel)}</span>
                   </div>
-                  <span class="mt-1.5 inline-flex items-center gap-1 text-[11px] font-bold text-teal-900">
-                    ${t(c.mapLinkLabel)}
-                  </span>
+                  <p class="text-xs font-bold text-stone-900 mt-0.5">${t(v2.name)}</p>
+                  <p class="text-[10px] text-stone-600 leading-snug mt-0.5">${t(v2.address)}</p>
                 </a>
               </div>
 
               <!-- Parking Only -->
               <div class="flex items-start gap-2.5 bg-white/95 rounded-2xl p-2.5 border border-teal-300 shadow-2xs">
-                <span class="text-lg leading-none mt-0.5">🅿️</span>
+                <span class="text-base leading-none mt-0.5">🅿️</span>
                 <div>
                   <p class="text-xs font-bold text-stone-900">${t(c.parkingCard.heading)}</p>
                   <p class="text-[11px] text-stone-600 leading-snug mt-0.5">${t(c.parkingCard.text)}</p>
@@ -1324,7 +1292,7 @@
         `;
       }
 
-      // PAGE 7: YADAV FAMILY (Clean, uncluttered tribute & tap-to-call contacts)
+      // PAGE 7: YADAV FAMILY
       if (card.type === "contacts") {
         const c = WEDDING_CONFIG.contactsCard;
         const phoneRows = c.phones.map(num => {
@@ -1341,27 +1309,33 @@
         }).join("");
 
         return `
-          <div class="w-full h-full ornate-frame flex flex-col justify-between p-5 pt-3 pb-4 overflow-y-auto card-scroll"
+          <div class="w-full h-full ornate-frame flex flex-col justify-between p-4 pt-2.5 pb-3.5 overflow-y-auto card-scroll"
                style="background: linear-gradient(165deg, #fecdd3 0%, #fde68a 52%, #fed7aa 100%); color: #4c0519;">
 
             <div class="relative z-10 text-center">
               <span class="inline-block px-3 py-0.5 rounded-full text-[10px] font-bold bg-white/85 text-[#5c1421] border border-rose-300 shadow-2xs">
                 ${t(c.badge)}
               </span>
-              <h2 class="font-serif-wedding text-4xl font-bold text-[#4a0e1a] mt-1">
+              <h2 class="font-serif-wedding gold-sheen text-3xl sm:text-[36px] font-bold text-[#4a0e1a] mt-1">
                 ${t(c.title)}
               </h2>
             </div>
 
-            <div class="relative z-10 space-y-2 my-1.5">
-              <!-- Elders & Hosts -->
+            <div class="relative z-10 space-y-2 my-1">
+              <!-- Elders & Hosts with Clean Crest Divider -->
               <div class="bg-white/95 backdrop-blur-md rounded-2xl p-3 border border-rose-200 text-center shadow-2xs space-y-2">
                 <div>
                   <p class="text-[10px] uppercase tracking-wider font-bold text-rose-900/75">${t(c.eldersLabel)}</p>
                   <p class="text-xs sm:text-sm font-bold text-stone-900 mt-0.5">${t(c.eldersNames)}</p>
                 </div>
 
-                <div class="border-t border-rose-200/70 pt-2">
+                <div class="flex items-center justify-center gap-2 text-amber-700/70 text-[10px]">
+                  <span class="h-px flex-1 bg-rose-200"></span>
+                  <span>✿</span>
+                  <span class="h-px flex-1 bg-rose-200"></span>
+                </div>
+
+                <div>
                   <p class="text-[10px] uppercase tracking-wider font-bold text-rose-900/75">${t(c.hostsLabel)}</p>
                   <p class="text-sm font-bold text-[#5c1421] mt-0.5">${t(c.hostsNames)}</p>
                   <p class="text-xs font-semibold text-stone-700 mt-0.5">${t(c.familyLine)}</p>
@@ -1442,6 +1416,28 @@
       });
     }
 
+    // Auto-pause music when switching tabs, leaving the app, or locking the phone
+    function setupAutoPauseMusic() {
+      document.addEventListener("visibilitychange", () => {
+        if (document.hidden && isPlayingMusic) {
+          const audio = document.getElementById("bg-music");
+          if (audio) audio.pause();
+          isPlayingMusic = false;
+          updateMusicLabel();
+        }
+      });
+    }
+
+    function dismissSwipeHint() {
+      if (hasSwipedOnce) return;
+      hasSwipedOnce = true;
+      const hint = document.getElementById("swipe-hint-pill");
+      if (hint) {
+        hint.style.opacity = "0";
+        setTimeout(() => hint.remove(), 300);
+      }
+    }
+
     function renderDeck() {
       buildDeckData();
       const track = document.getElementById("cards-track");
@@ -1497,6 +1493,7 @@
     }
 
     function goToCard(index) {
+      dismissSwipeHint();
       const total = deckCards.length;
       if (index < 0) index = 0;
       if (index >= total) index = 0;
@@ -1580,6 +1577,7 @@
       renderDeck();
       fetchSriGanganagarWeather();
       setupSwipeGestures();
+      setupAutoPauseMusic();
       document.getElementById("prev-btn").addEventListener("click", prevCard);
       document.getElementById("next-btn").addEventListener("click", nextCard);
       setInterval(updateCountdown, 1000);
